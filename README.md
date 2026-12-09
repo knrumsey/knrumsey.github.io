@@ -1,27 +1,13 @@
-# [Start Bootstrap](http://startbootstrap.com/) - [Clean Blog](http://startbootstrap.com/template-overviews/clean-blog/)
+# Kellin Rumsey's website
 
-[Clean Blog](http://startbootstrap.com/template-overviews/clean-blog/) is a stylish, responsive blog theme for [Bootstrap](http://getbootstrap.com/) created by [Start Bootstrap](http://startbootstrap.com/). This theme features a blog homepage, about page, contact page, and an example post page along with a working PHP contact form.
+This is a static site for GitHub Pages. The main pages are `index.html`, `publications.html`, `software.html`, and `leaderboard.html`; their shared styling is in `css/site.css`. The CV and software images live in `img/`.
 
-## Getting Started
+To preview locally, run `python3 -m http.server` in the repository and visit `http://localhost:8000/`. No build step or package installation is needed for the main site.
 
-To begin using this template, choose one of the following options to get started:
-* [Download the latest release on Start Bootstrap](http://startbootstrap.com/template-overviews/clean-blog/)
-* Clone the repo: `git clone https://github.com/BlackrockDigital/startbootstrap-clean-blog.git`
-* Fork the repo
+## Leaderboard data
 
-## Bugs and Issues
+The leaderboard reads `data/leaderboard.json`, a compact summary generated from `sim_study_testfuncs.csv`. To rebuild it after updating the source CSV, run `python3 scripts/build_leaderboard.py` from the repository root. An alternate CSV path can be passed as the first argument. The input must have the same duqling synthetic-results columns, one record per method and scenario, and finite CRPS and FVU scores. The builder rejects duplicate method/scenario records and non-synthetic rows.
 
-Have a bug or an issue with this template? [Open a new issue](https://github.com/BlackrockDigital/startbootstrap-clean-blog/issues) here on GitHub or leave a comment on the [template overview page at Start Bootstrap](http://startbootstrap.com/template-overviews/clean-blog/).
+The builder ranks methods within each function, training size, noise level, design, and replication, including recorded fallback scores. It uses average ranks for ties and counts all tied lowest scores as wins. The page aggregates those ranks over the selected settings; successful-run times are retained for median calculation, and failures are counted separately. It does not normalize the raw CRPS values or reproduce the paper's relative-CRPS analysis. Methods must be evaluated on comparable scenarios for cross-method summaries to be meaningful; inspect scenario coverage and benchmark conditions before adding new results.
 
-## Creator
-
-Start Bootstrap was created by and is maintained by **[David Miller](http://davidmiller.io/)**, Owner of [Blackrock Digital](http://blackrockdigital.io/).
-
-* https://twitter.com/davidmillerskt
-* https://github.com/davidtmiller
-
-Start Bootstrap is based on the [Bootstrap](http://getbootstrap.com/) framework created by [Mark Otto](https://twitter.com/mdo) and [Jacob Thorton](https://twitter.com/fat).
-
-## Copyright and License
-
-Copyright 2013-2016 Blackrock Digital LLC. Code released under the [MIT](https://github.com/BlackrockDigital/startbootstrap-clean-blog/blob/gh-pages/LICENSE) license.
+The older `software2.html` page and its original theme assets are retained for compatibility. The `R/` scripts and other legacy files have also been left in place pending review.

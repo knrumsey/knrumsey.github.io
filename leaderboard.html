@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore duqling's synthetic emulator benchmark by test function, sample size and noise level.">
+  <title>Emulator leaderboard | Kellin Rumsey</title><link rel="stylesheet" href="css/site.css">
+  <script src="js/leaderboard.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html">Kellin Rumsey<span>.</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="publications.html">Publications</a><a href="software.html">Software</a><a href="leaderboard.html" aria-current="page">Leaderboard</a><a href="img/CV.pdf">CV <span aria-hidden="true">↗</span></a></nav></div></header>
+  <main class="shell interior leaderboard-page">
+    <div class="page-heading leaderboard-heading"><p class="eyebrow">DUQLING · SYNTHETIC BENCHMARK</p><h1>Emulator leaderboard<span class="period">.</span></h1><p>There’s no universally best emulator. Explore how the comparison changes with the problem.</p><a class="paper-link" href="https://arxiv.org/abs/2512.09060">Read the comparison paper ↗</a></div>
+    <section aria-labelledby="filters-heading" class="filter-section"><div class="section-heading"><h2 id="filters-heading">Choose a setting</h2><button id="reset" class="text-button" type="button">Reset filters</button></div>
+      <div class="filters">
+        <label>Training points<select id="training"></select></label>
+        <label>Noise-to-signal ratio<select id="noise"></select></label>
+        <label>Input dimensions<select id="dimension"></select></label>
+        <label>Test function<select id="function"></select></label>
+        <label>Rank by<select id="metric"><option value="0">CRPS</option><option value="1">FVU</option></select></label>
+      </div>
+      <p class="filter-note" id="setting-summary" aria-live="polite">Loading results…</p>
+    </section>
+    <div id="load-error" class="load-error" role="alert" hidden>Results could not be loaded. Open this site through a local web server or GitHub Pages and try again.</div>
+    <div id="results" hidden>
+      <section class="tradeoff-section" aria-labelledby="tradeoff-heading"><div class="section-heading"><div><p class="eyebrow">ACCURACY &amp; COMPUTATION</p><h2 id="tradeoff-heading">Explore the tradeoff</h2></div><p>Lower and farther left is better. Select a point to identify a method.</p></div><div class="chart-wrap"><svg id="tradeoff" viewBox="0 0 800 330" role="img" aria-labelledby="chart-title chart-description"><title id="chart-title">Mean rank and runtime by emulator</title><desc id="chart-description">Lower mean rank is better; runtime is on a logarithmic scale. Select a point for details, or use the table below.</desc></svg></div><p class="chart-detail" id="chart-detail" aria-live="polite">Select a point or method below to explore.</p></section>
+      <section class="rank-section" aria-labelledby="rank-heading"><div class="section-heading"><div><p class="eyebrow">RESULTS</p><h2 id="rank-heading">Compare methods</h2></div><label class="sort-label">Sort by <select id="sort"><option value="rank">Mean rank</option><option value="wins">Win rate</option><option value="time">Median runtime</option><option value="failure">Failure rate</option><option value="name">Method</option></select></label></div>
+        <div class="table-scroll"><table class="leader-table"><thead><tr><th scope="col">Method</th><th scope="col">Mean rank <span>↓ better</span></th><th scope="col">Win rate</th><th scope="col">Median time <span>successful runs</span></th><th scope="col">Failures</th><th scope="col">Scenarios</th></tr></thead><tbody id="leader-rows"></tbody></table></div>
+      </section>
+      <details class="method-notes"><summary>How to read these results</summary><div><p>Within each test function, setting, and replication, methods are ranked by the selected metric (lower is better). The table averages those ranks across the selected scenarios. A win is a lowest score, including ties; tied methods receive their average rank. Rankings compare the methods available in each scenario, so ranks across training sizes with different fields are not directly equivalent.</p><p>CRPS measures probabilistic predictive performance; FVU measures point-prediction error relative to response variance. The source CSV contains unscaled CRPS, so this view compares ranks within each scenario instead of averaging raw scores across functions. It does not reproduce the paper’s rescaled relative-CRPS Pareto plot.</p><p>Failed fits, predictions, and timeouts are counted as failures. Their recorded fallback scores remain in the ranking, following the study’s fallback approach. Median total time uses successful runs only; a method with no successful runs has no displayed time. Timings reflect the study’s computing environment and should be interpreted cautiously.</p><p>This initial view covers synthetic test functions only. The 5,000-point setting excludes four methods in the source data; the paper also examines real datasets, which are not included here. Results reflect the implementations and settings used in the study.</p></div></details>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>© Kellin Rumsey</span><div><a href="https://github.com/knrumsey">GitHub ↗</a><a href="https://www.linkedin.com/in/knrumsey/">LinkedIn ↗</a><a href="https://stats.stackexchange.com/users/126931/knrumsey">Cross Validated ↗</a></div></div></footer>
+</body>
+</html>

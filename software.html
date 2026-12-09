@@ -1,228 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-
-    <style>
-        /* Style for the image grid */
-        .image-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-        }
-
-        /* Style for the square images */
-        .image-grid a {
-            display: block;
-            width: 100%;
-            cursor: pointer;
-        }
-
-        .image-grid img {
-            width: 100%;
-            height: auto;
-            object-fit: cover;
-            border: 1px solid #ccc;
-        }
-
-        /* Media Query for mobile devices */
-        @media (max-width: 768px) {
-            .image-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>KNR - Software</title>
-
-    <!-- Bootstrap Core CSS -->
-    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Theme CSS -->
-    <link href="css/clean-blog.min.css" rel="stylesheet">
-
-    <!-- Custom Fonts -->
-    <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-    <link href='https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
-    <link href='https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800' rel='stylesheet' type='text/css'>
-
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
-
-</head>
-
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Software by and contributed to by Kellin Rumsey."><title>Software | Kellin Rumsey</title><link rel="stylesheet" href="css/site.css"></head>
 <body>
-
-    <!-- Navigation -->
-    <nav class="navbar navbar-default navbar-custom navbar-fixed-top">
-        <div class="container-fluid">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header page-scroll">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                    <span class="sr-only">Toggle navigation</span>
-                    Menu <i class="fa fa-bars"></i>
-                </button>
-                <a class="navbar-brand" href="index.html">Kellin Rumsey</a>
-            </div>
-
-            <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-                <ul class="nav navbar-nav navbar-right">
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-                    <li>
-                        <a href="img/CV.pdf" target="_blank">CV</a>
-                    </li>
-                   <li>
-                        <a href="publications.html">Publications</a>
-                    </li>
-                   <li>
-                        <a href="software.html">Software</a>
-                    </li>
-                </ul>
-            </div>
-            <!-- /.navbar-collapse -->
-        </div>
-        <!-- /.container -->
-    </nav>
-
-    <!-- Page Header -->
-    <!-- Set your background image for this header on the line below. -->
-    <header class="intro-header" style="background-image: url('img/Desert.jpeg')">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-                    <div class="post-heading">
-                        <h1>Software</h1>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-
-    <hr>
-
-    <!-- Main Content -->
-    <div class="container">
-    <h1> Author </h1>
-    <div class="image-grid">
-        <!-- First Image -->
-        <a href="https://github.com/knrumsey/duqling" target="_blank">
-            <img src="img/DUQLING.png" alt="DUQLING">
-        </a>
-
-        <!-- Second Image -->
-        <a href="https://github.com/knrumsey/GBASS" target="_blank">
-            <img src="img/GBASS.png" alt="GBASS">
-        </a>
-
-        <!-- Third Image -->
-        <a href="https://github.com/knrumsey/coactivity" target="_blank">
-            <img src="img/Coactivity.png" alt="CONCORDANCE">
-        </a>
-
-        <!-- Third Image -->
-        <a href="https://github.com/knrumsey/spareGParts" target="_blank">
-            <img src="img/spareGParts.png" alt="spareGParts">
-        </a>
-
-        <!-- Fourth Image -->
-        <a href="https://github.com/knrumsey/leapgp" target="_blank">
-            <img src="img/LEAPGP.png" alt="LEAPGP">
-        </a>
-
-        <!-- Fifth Image -->
-        <a href="https://github.com/knrumsey/khaos" target="_blank">
-            <img src="img/KHAOS.png" alt="KHAOS">
-        </a>
-
-        <!-- Fifth Image -->
-        <a href="https://github.com/knrumsey/conforest" target="_blank">
-            <img src="img/CONFOREST.png" alt="CONFOREST">
-        </a>
-
-        <!-- Fifth Image -->
-        <a href="https://github.com/knrumsey/quack" target="_blank">
-            <img src="img/QUACK.png" alt="QUACK">
-        </a>
-    </div>
-    <br><br>
-    <h1> Contributor </h1>
-    <div class="image-grid">
-
-        <!-- Sixth Image -->
-        <a href="https://github.com/lanl/BASS" target="_blank">
-            <img src="img/BASS.png" alt="BASS">
-        </a>
-
-        <!-- Seventh Image -->
-        <a href="https://github.com/knrumsey/PRISM" target="_blank">
-            <img src="img/PRISM.png" alt="PRISM">
-        </a>
-    </div>
-    </div>
-    <hr>
-    <!-- Footer -->
-        <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-                    <ul class="list-inline text-center">
-                        <li>
-                            <a href="https://www.linkedin.com/in/knrumsey/">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://stats.stackexchange.com/users/126931/knrumsey">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fa fa-stack-exchange fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/knrumsey">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li>
-                    </ul>
-                    <p class="copyright text-muted">Last updated 09/2022</p>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- jQuery -->
-    <script src="vendor/jquery/jquery.min.js"></script>
-
-    <!-- Bootstrap Core JavaScript -->
-    <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
-
-    <!-- Contact Form JavaScript -->
-    <script src="js/jqBootstrapValidation.js"></script>
-    <script src="js/contact_me.js"></script>
-
-    <!-- Theme JavaScript -->
-    <script src="js/clean-blog.min.js"></script>
-
+  <header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html">Kellin Rumsey<span>.</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="publications.html">Publications</a><a href="software.html" aria-current="page">Software</a><a href="leaderboard.html">Leaderboard</a><a href="img/CV.pdf">CV <span aria-hidden="true">↗</span></a></nav></div></header>
+  <main class="shell interior">
+    <div class="page-heading"><p class="eyebrow">CODE &amp; TOOLS</p><h1>Software<span class="period">.</span></h1><p>Open-source tools for statistical research and uncertainty quantification.</p></div>
+    <section class="content-section"><h2>Author</h2><div class="software-grid">
+      <a class="software-item" href="https://github.com/knrumsey/duqling"><img src="img/DUQLING.png" alt=""><span><strong>duqling</strong><small>Reproducible uncertainty quantification research</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="software-item" href="https://github.com/knrumsey/GBASS"><img src="img/GBASS.png" alt=""><span><strong>GBASS</strong><small>Generalized Bayesian adaptive spline models</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="software-item" href="https://github.com/knrumsey/coactivity"><img src="img/Coactivity.png" alt=""><span><strong>coactivity</strong><small>Concordance and active subspace analysis</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="software-item" href="https://github.com/knrumsey/spareGParts"><img src="img/spareGParts.png" alt=""><span><strong>spareGParts</strong></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="software-item" href="https://github.com/knrumsey/leapgp"><img src="img/LEAPGP.png" alt=""><span><strong>leapgp</strong><small>Localized ensembles of approximate Gaussian processes</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="software-item" href="https://github.com/knrumsey/khaos"><img src="img/KHAOS.png" alt=""><span><strong>khaos</strong></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="software-item" href="https://github.com/knrumsey/conforest"><img src="img/CONFOREST.png" alt=""><span><strong>conforest</strong></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="software-item" href="https://github.com/knrumsey/quack"><img src="img/QUACK.png" alt=""><span><strong>quack</strong><small>Uncertainty quantification and Bayesian calibration</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div></section>
+    <section class="content-section"><h2>Contributor</h2><div class="software-grid">
+      <a class="software-item" href="https://github.com/lanl/BASS"><img src="img/BASS.png" alt=""><span><strong>BASS</strong><small>Bayesian adaptive spline surfaces</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="software-item" href="https://github.com/knrumsey/PRISM"><img src="img/PRISM.png" alt=""><span><strong>PRISM</strong><small>Tools for in situ modeling</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>© Kellin Rumsey</span><div><a href="https://github.com/knrumsey">GitHub ↗</a><a href="https://www.linkedin.com/in/knrumsey/">LinkedIn ↗</a><a href="https://stats.stackexchange.com/users/126931/knrumsey">Cross Validated ↗</a></div></div></footer>
 </body>
-
 </html>
